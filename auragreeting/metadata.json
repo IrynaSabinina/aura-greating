@@ -1,0 +1,5 @@
+
+{
+  "name": "AuraGreeting AI",
+  "description": "A high-end greeting application that uses Gemini AI to generate personalized poetic welcomes and saves visitor names to a Firebase Firestore database."
+}
